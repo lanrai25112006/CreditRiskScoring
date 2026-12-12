@@ -1,0 +1,28 @@
+# Môi trường ảo (Bắt buộc)
+.venv/
+venv/
+env/
+
+# Cache Python & Jupyter Notebook
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+
+# Video demo dung lượng lớn
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Cấu hình IDE & File rác Windows/macOS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Biến môi trường & Log
+.env
+*.log
