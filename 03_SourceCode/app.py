@@ -18,7 +18,7 @@ st.set_page_config(
 )
 
 st.title("🏦 Hệ thống Chấm điểm Tín dụng & Dự báo Nguy cơ Vỡ nợ")
-st.caption("Đồ án môn Học máy (608807 - HUCE) | Mô hình tối ưu: XGBoost Pipeline (Test ROC-AUC: 0.96)")
+st.caption("Học máy (608807 - HUCE) | Mô hình tối ưu: XGBoost Pipeline (Test ROC-AUC: 0.96)")
 
 @st.cache_resource
 def get_model():
